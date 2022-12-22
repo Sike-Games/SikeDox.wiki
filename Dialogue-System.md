@@ -11,7 +11,7 @@ Supported elements for the dialogue system:
 ```
 
 ---
-#Brackets
+# Brackets
 
 *Pauses* - Used to add delays in text scrolling
 It has two separate methods of 
