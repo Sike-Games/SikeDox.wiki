@@ -15,6 +15,18 @@ Supported elements for the dialogue system:
 # Brackets
 
 *Pauses* - Used to add delays in text scrolling
-It has two separate methods of 
-[...] 
+Add a variable number of dots to adjust the delay length
+```sh
+[...]
+```
+I want to add a feature in the future to specify how many seconds to delay for
+[1.0] or something
+
+-
+
+*Parameters* - Used to pass generic string tag-like data into blueprint
+```sh
+[Sound=Pop_01]
+[Anim=HappyReact_01]
+```
 
