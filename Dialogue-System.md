@@ -1,5 +1,3 @@
-### Dialogue System
-
 # Testbeds: TB_Dialogue
 
 Supported elements for the dialogue system:
