@@ -5,13 +5,13 @@
 Supported elements for the dialogue system:
 
 ---
-Tags
+**Tags**
 ```sh
 <Default> This is default text</> <KeywordA>this this fancy text</>
 ```
 
 ---
-Brackets
+**Brackets**
 Pauses - Used to add delays in text scrolling
 It has two separate methods of 
 [...] 
