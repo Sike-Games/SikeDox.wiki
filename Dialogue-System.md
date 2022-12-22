@@ -1,13 +1,12 @@
-# Sike Dox
 ## Dialogue System
 
-Testbeds: TB_Dialogue
+# Testbeds: TB_Dialogue
 
 Supported elements for the dialogue system:
 
 ---
-```sh
 Tags
+```sh
 <Default> This is default text</> <KeywordA>this this fancy text</>
 ```
 
