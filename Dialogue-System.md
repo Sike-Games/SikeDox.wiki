@@ -5,7 +5,8 @@ Supported elements for the dialogue system:
 ---
 # Tags
 
-Tags change the style of the text.  Font styles are stored in a table called 'FontStyleTable'
+Tags change the style of the text.  
+Font styles are stored in a table called 'FontStyleTable'
 
 ```sh
 <Default>This is default text</> <KeywordA>this is fancy text</>
