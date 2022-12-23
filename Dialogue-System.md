@@ -44,7 +44,7 @@ Speed - Modulate the speed of the following characters, use <> angled brackets t
 ```sh
 <>
 <1.5> - This dialogue plays out at 1.5x the base speed, ignoring any other speed modifications
-<*1.5> - This dialogue plays at the character's base speed, multiplied by this number
+<*1.5> - (Unimplemented) This dialogue plays at the character's base speed, multiplied by this number
 ```
 
 Voice - Change the character/quality of the following voice lines( ex. Voice=Angry )
