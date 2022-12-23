@@ -30,15 +30,6 @@ Add a variable number of dots to adjust the delay length
 [Anim=HappyReact_01]
 ```
 
----
-# Implementation Notes:
-
-**Base Typing Speed** is defined in terms of characters per second. Currently defined at 60  
-**Character Typing Speed** is defined as relative to Base Typing Speed, value of 1.0 results in text playing out at Base Typing Speed  
-**Page Speed** defaults to Character Typing Speed, but can be overridden
-
----
-# TODOs(ideas):
 
 Speed - Modulate the speed of the following characters, use <> angled brackets to denote speed changes
 ```sh
@@ -46,6 +37,18 @@ Speed - Modulate the speed of the following characters, use <> angled brackets t
 <1.5> - This dialogue plays out at 1.5x the base speed, ignoring any other speed modifications
 <*1.5> - (Unimplemented) This dialogue plays at the character's base speed, multiplied by this number
 ```
+
+---
+# Implementation Notes:
+
+**Base Typing Speed** is defined in terms of characters per second. Currently defined at 60  
+**Character Typing Speed** is defined as relative to Base Typing Speed, value of 1.0 results in text playing out at Base Typing Speed  
+**Page Speed** defaults to Character Typing Speed, but can be overridden
+
+Speed changes modify the DialogueToken's duration parameter to change the playback rate
+
+---
+# TODOs(ideas):
 
 Voice - Change the character/quality of the following voice lines( ex. Voice=Angry )
 
