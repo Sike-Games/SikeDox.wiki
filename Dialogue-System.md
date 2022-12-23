@@ -31,3 +31,11 @@ I want to add a feature in the future to specify how many seconds to delay for
 [Anim=HappyReact_01]
 ```
 
+---
+TODOs(ideas):
+Speed - Modulate the speed of the following characters
+   - Speed has some potential syntax conflicts with the pause as a number, example being: 
+   [1.5], does this mean pause for 1.5 seconds? Or modulate speed by 1.5x?
+
+Voice - Change the character/quality of the following voice lines( ex. Voice=Angry )
+FX - Play FX
