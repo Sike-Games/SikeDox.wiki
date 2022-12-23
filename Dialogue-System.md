@@ -18,9 +18,8 @@ Supported elements for the dialogue system:
 Add a variable number of dots to adjust the delay length
 ```sh
 [...]
+[1.0] - Pauses for 1.0 seconds
 ```
-I want to add a feature in the future to specify how many seconds to delay for
-[1.0] or something
 
 ---
 
@@ -34,10 +33,17 @@ I want to add a feature in the future to specify how many seconds to delay for
 ---
 # TODOs(ideas):
 
-Speed - Modulate the speed of the following characters
-   - Speed has some potential syntax conflicts with the pause as a number, example being: 
-   [1.5], does this mean pause for 1.5 seconds? Or modulate speed by 1.5x?
+Speed - Modulate the speed of the following characters, use <> angled brackets to denote speed changes
+```sh
+<>
+<1.5> - This dialogue plays out at 1.5x the base speed, ignoring any other speed modifications
+<*1.5> - This dialogue plays at the character's base speed, multiplied by this number
+```
 
 Voice - Change the character/quality of the following voice lines( ex. Voice=Angry )
 
 FX - Play FX
+
+Can't Skip - Make a tag that wouldn't prevent player from skipping past if it triggers a special event.
+
+Have voice audio modulate the rate of text playback
