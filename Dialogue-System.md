@@ -33,7 +33,6 @@ Add a variable number of dots to adjust the delay length
 
 Speed - Modulate the speed of the following characters, use <> angled brackets to denote speed changes
 ```sh
-<>
 <1.5> - This dialogue plays out at 1.5x the base speed, ignoring any other speed modifications
 <*1.5> - (Unimplemented) This dialogue plays at the character's base speed, multiplied by this number
 ```
