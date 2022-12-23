@@ -31,6 +31,13 @@ Add a variable number of dots to adjust the delay length
 ```
 
 ---
+# Implementation Notes:
+
+Base Typing Speed is defined in terms of characters per second.
+Character Typing Speed is defined as relative to Base Typing Speed, value of 1.0 results in text playing out at Base Typing Speed
+Page Speed defaults to Character Typing Speed, but can be overridden
+
+---
 # TODOs(ideas):
 
 Speed - Modulate the speed of the following characters, use <> angled brackets to denote speed changes
