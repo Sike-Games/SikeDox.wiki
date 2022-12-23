@@ -17,7 +17,7 @@ Supported elements for the dialogue system:
 *Pauses* - Used to add delays in text scrolling
 Add a variable number of dots to adjust the delay length
 ```sh
-[...]
+[...] - one . is defined as 0.25 seconds
 [1.0] - Pauses for 1.0 seconds
 ```
 
