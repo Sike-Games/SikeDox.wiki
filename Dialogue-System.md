@@ -26,6 +26,7 @@ I want to add a feature in the future to specify how many seconds to delay for
 
 *Parameters* - Used to pass generic string tag-like data into blueprint
 ```sh
+[Jump]
 [Sound=Pop_01]
 [Anim=HappyReact_01]
 ```
