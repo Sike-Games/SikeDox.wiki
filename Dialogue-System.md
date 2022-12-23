@@ -54,3 +54,5 @@ FX - Play FX
 Can't Skip - Make a tag that wouldn't prevent player from skipping past if it triggers a special event.
 
 Have voice audio modulate the rate of text playback
+
+Camera Controls
