@@ -2,7 +2,7 @@
 
 NPCs are controlled largely by a component: StateMachine_Ability
 
-It contains a hierarchical state machine built on top of the unreal ability system to support interuptable delays and wait events
+It contains a hierarchical state machine built on top of the unreal ability system to support interruptible delays and wait events
 
 The state machine can have 1 active state and can transition between states
 
