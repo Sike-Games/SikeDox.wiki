@@ -6,7 +6,7 @@ It contains a hierarchical state machine built on top of the unreal ability syst
 
 The state machine can have 1 active state and can transition between states
 
--
+---
 
 States can be implemented in 2 different ways.
 
@@ -17,7 +17,7 @@ StateMachine_Ability contains an array called 'GlobalStatesToCreate', this insta
 
 'StatesToCreate' exists for special states that only certain NPCs should need to access.
 
--
+---
 
 States can call TransitionToState on the owning component to change the active state.
 Or they can call ExitState and the owning component will resolve what state should be activated next, but one state will
