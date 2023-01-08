@@ -3,6 +3,22 @@
 Supported elements for the dialogue system:
 
 ---
+# Dialogue Tree Class
+
+Dialogue trees can be created from util functions by searching for:
+'Make Dialogue'
+There are many functions that cover different cases
+
+If you're creating a dialogue from WITHIN a dialogue BP child asset:
+Override the BuildTree() function and
+
+Call CreateSequentialDialogue
+
+Or manually setup a dialogue tree by setting the root page and appending
+new pages to it
+
+
+---
 # Tags
 
 Tags change the style of the text.  
