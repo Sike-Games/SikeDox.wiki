@@ -24,6 +24,9 @@ new pages to it
 
 From the root page, call SetNextPage() and build a chain of pages
 
+
+
+
 ---
 # Dialogue Content
 ---
@@ -49,6 +52,9 @@ Add a variable number of dots to adjust the delay length
 [1.0] - Pauses for 1.0 seconds
 ```
 
+
+
+
 ---
 
 *Parameters* - Used to pass generic string tag-like data into blueprint
@@ -65,6 +71,10 @@ Speed - Modulate the speed of the following characters, use <> angled brackets t
 <*1.5> - (Unimplemented) This dialogue plays at the character's base speed, multiplied by this number
 ```
 
+
+
+
+
 ---
 # Implementation Notes:
 
@@ -73,6 +83,10 @@ Speed - Modulate the speed of the following characters, use <> angled brackets t
 **Page Speed** defaults to Character Typing Speed, but can be overridden
 
 Speed changes modify the DialogueToken's duration parameter to change the playback rate
+
+
+
+
 
 ---
 # TODOs(ideas):
