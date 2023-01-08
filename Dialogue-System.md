@@ -3,11 +3,14 @@
 Supported elements for the dialogue system:
 
 ---
-# Dialogue Tree Class
+# Dialogue Tree
 
 Dialogue trees can be created from util functions by searching for:
 'Make Dialogue'
 There are many functions that cover different cases
+
+You can also create Blueprint assets that derive from XDialogue
+and construct those and pass those as dialogue objects
 
 If you're creating a dialogue from WITHIN a dialogue BP child asset:
 Override the BuildTree() function and
