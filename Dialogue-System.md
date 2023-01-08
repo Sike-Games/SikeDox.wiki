@@ -27,7 +27,7 @@ From the root page, call SetNextPage() and build a chain of pages
 ---
 # Dialogue Content
 ---
-# Tags
+## Tags
 
 Tags change the style of the text.  
 Font styles are stored in a table called 'FontStyleTable'
@@ -40,7 +40,7 @@ Font styles are stored in a table called 'FontStyleTable'
 
 
 ---
-# Brackets
+## Brackets
 
 *Pauses* - Used to add delays in text scrolling
 Add a variable number of dots to adjust the delay length
