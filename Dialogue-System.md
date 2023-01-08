@@ -12,11 +12,14 @@ There are many functions that cover different cases
 If you're creating a dialogue from WITHIN a dialogue BP child asset:
 Override the BuildTree() function and
 
-Call CreateSequentialDialogue
+**Call CreateSequentialDialogue()**
+
+This is by far the easiest way to create dialogue
 
 Or manually setup a dialogue tree by setting the root page and appending
 new pages to it
 
+From the root page, call SetNextPage() and build a chain of pages
 
 ---
 # Tags
