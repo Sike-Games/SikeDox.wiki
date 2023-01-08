@@ -25,6 +25,8 @@ new pages to it
 From the root page, call SetNextPage() and build a chain of pages
 
 ---
+# Dialogue Content
+---
 # Tags
 
 Tags change the style of the text.  
