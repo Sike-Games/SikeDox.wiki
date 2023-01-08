@@ -77,11 +77,11 @@ Speed changes modify the DialogueToken's duration parameter to change the playba
 ---
 # TODOs(ideas):
 
-##Implementation Ideas:
+## Implementation Ideas:
 It would probably be good to make sure that we can append dialogue objects together
 Also making the API clearer for creating dialogue from within XDialogue objects through BuildTree()
 
-##Content Ideas
+## Content Ideas
 Voice - Change the character/quality of the following voice lines( ex. Voice=Angry )
 
 FX - Play FX
