@@ -15,3 +15,5 @@ InputData_DataTable
 
 -You MUST set in the parent widget's properties panel for TabList the input data table entries set and Auto Listen for Input should be set to true, i dont currently know how to manually get it to listen
 
+References:
+https://sharundaar.github.io/unreal-ui-input-routing.html
