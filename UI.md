@@ -1,8 +1,5 @@
 The current UI system is a frankenstein between my own implementation and CommonUI
 
-CommonUI Input reference
-https://dev.epicgames.com/community/learning/talks-and-demos/k88P/lyra-cross-platform-ui-development
-
 The commonUI migration is a WIP
 
 # Input
@@ -22,5 +19,8 @@ The next pause input (after unpausing) would be ignored, I fixed this by adding 
 remove mapping context and corresponding add mapping context upon pausing/unpausing the menu
 for the default control schemes, I have no idea why this fixed anything but it did
 
-References:
+# References:
 https://sharundaar.github.io/unreal-ui-input-routing.html
+
+**CommonUI Input reference**
+https://dev.epicgames.com/community/learning/talks-and-demos/k88P/lyra-cross-platform-ui-development
