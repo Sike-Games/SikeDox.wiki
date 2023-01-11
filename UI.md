@@ -19,6 +19,10 @@ The next pause input (after unpausing) would be ignored, I fixed this by adding 
 remove mapping context and corresponding add mapping context upon pausing/unpausing the menu
 for the default control schemes, I have no idea why this fixed anything but it did
 
+# Editor
+Add BP editor scripts to toolbars
+https://twitter.com/MilkyEngineer/status/1379644279480446982
+
 # References:
 https://sharundaar.github.io/unreal-ui-input-routing.html
 
