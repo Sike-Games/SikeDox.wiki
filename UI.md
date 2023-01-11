@@ -12,6 +12,13 @@ InputData_DataTable
 
 -You MUST set in the parent widget's properties panel for TabList the input data table entries set and Auto Listen for Input should be set to true, i dont currently know how to manually get it to listen
 
+# Focus
+Restoring focus on navigation event
+Tip from Sharundaar in BenUI Discord:
+My current stack has a Layer at the top level where everything is attached to, and when an input bubbles all the way to it, I check if it's a navigation input, check if I have a "Last valid focused element" (captured by registering to the OnFocusChanging Slate global event), and if none is found, well find one and give it focus
+FSlateApplication::Get().OnFocusChanging().AddUObject(this, &UNGFocusSystem::OnFocusChanging);
+what you could do is every time the focus is set to something valid (meaning a widget in your UI stack), save that element with a WeakPtr and restore focus to it when some nav input is done
+
 # Player Controller
 IMPORTANT NOTE: For some reason when I was trying to use enhanced input for the pause menu button
 When I would unpause and give input back to Game Only mode on the player controller
