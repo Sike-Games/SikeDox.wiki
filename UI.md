@@ -5,7 +5,7 @@ https://dev.epicgames.com/community/learning/talks-and-demos/k88P/lyra-cross-pla
 
 The commonUI migration is a WIP
 
-#Input
+# Input
 
 To get input to a widget, it must derive from UXUserWidget or UCommonActivatableWidget
 and call ActivateWidget() on it.
@@ -15,7 +15,7 @@ InputData_DataTable
 
 -You MUST set in the parent widget's properties panel for TabList the input data table entries set and Auto Listen for Input should be set to true, i dont currently know how to manually get it to listen
 
-#Player Controller
+# Player Controller
 IMPORTANT NOTE: For some reason when I was trying to use enhanced input for the pause menu button
 When I would unpause and give input back to Game Only mode on the player controller
 The next pause input (after unpausing) would be ignored, I fixed this by adding a
