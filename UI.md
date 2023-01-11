@@ -13,6 +13,9 @@ InputData_DataTable
 -You MUST set in the parent widget's properties panel for TabList the input data table entries set and Auto Listen for Input should be set to true, i dont currently know how to manually get it to listen
 
 # Focus
+
+TODO: Add back in the menu fade transitions, right now they dont work because you cant focus on a button that is considered invisible, so it breaks the focus and you cant gain it back with purely a gamepad
+
 Restoring focus on navigation event
 
 Tip from Sharundaar in BenUI Discord:
